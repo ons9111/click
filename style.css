@@ -1,0 +1,32 @@
+.main{
+    display: flex;
+}
+.resim{
+    width: 200px;
+    height: 100vh;
+    border: 2px solid rgb(118,203,232);
+    border-radius: 30px;
+    margin: 10px;
+    background-size: cover;
+    flex: 0.5;
+    cursor: pointer;
+    transition: flex 0.5s;
+}
+.resim.active{
+    flex: 5;
+}
+#one{
+    background-image: url("images/feather-3010848_640.jpg");
+}
+#two{
+    background-image: url("images/night-3078326_640.jpg");
+}
+#three{
+    background-image: url("images/ocean-7461792_640.jpg");
+}
+#four{
+    background-image: url("images/pamir-9883842_640.jpg");
+}
+#five{
+    background-image: url("images/trees-8563877_640.jpg");
+}
